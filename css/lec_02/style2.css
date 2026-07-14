@@ -1,0 +1,26 @@
+body{
+    background-color: #E0B0FF;
+    font-family: "Poppins", static;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+    font-family: "Playwrite NZ", cursive;
+}
+
+h2{
+    font-family: "Yuyu", cursive;
+}
+
+p{
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+}
